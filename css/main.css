@@ -1,0 +1,75 @@
+
+.meal-image-section {
+  min-height: 320px;
+  background-size: cover;
+  background-position: center;
+  background-color: #c8b89a; 
+}
+
+
+.nav-tabs .nav-link {
+  font-size: 13px;
+  color: #6c757d;
+}
+.nav-tabs .nav-link.active {
+  font-weight: 600;
+  color: #dc3545;
+  border-bottom-color: #dc3545;
+}
+
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 13.5px;
+  color: #333;
+}
+.list-item:last-child { border: none; }
+
+.step-number {
+  min-width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff3cd;
+  color: #856404;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+
+.nut-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+
+.tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fff8ec;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #5a3e00;
+  line-height: 1.5;
+}
+
+
+.brand-icon-box {
+  width: 36px;
+  height: 36px;
+}
